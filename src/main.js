@@ -303,7 +303,7 @@ document.querySelector('#checkout-form').addEventListener('submit', (event) => {
   });
   const address = [customer.street, customer.number, customer.complement, customer.neighborhood, `${customer.city} - ${customer.state}`, customer.cep].filter(Boolean).join(', ');
   const message = `Olá, Luna Bella! Quero fazer este pedido:\n\n${lines.join('\n')}\n\nSubtotal: ${formatMoney(getCartTotal())}\n\nCliente: ${customer.name}\nTelefone: ${customer.phone}\nEndereço: ${address}`;
-  window.open(`https://wa.me/5575983745626?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+  window.open(`https://wa.me/5575998013978?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
   showToast('Resumo pronto para enviar no WhatsApp.');
 });
 
